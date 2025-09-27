@@ -1,16 +1,42 @@
-# React + Vite
+# Cybersecurity Learning Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple React project where you can view cybersecurity learning resources.  
+You can search for resources, filter them by category or search for resources using the search bar.
+Switch between light and dark mode.
 
-Currently, two official plugins are available:
+### Tools & Why I Used Them
+- **React:** For building the frontend with reusable components.  
+- **TailwindCSS:** For quick, clean, and responsive styling.  
+- **Node.js + Express:** To serve mock data through an API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## How to Run the Project
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Backend
+1. Go to the backend folder:  
+   `cd backend`  
+2. Install the necessary packages:  
+   `npm install`  
+3. Start the server:  
+   `node server.js`  
 
-## Expanding the ESLint configuration
+The backend will run at: http://localhost:5000/api/resources
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+1. Go to the frontend folder:  
+   `cd cyber-dashboard`  
+2. Install the necessary packages:  
+   `npm install`  
+3. Start the development server:  
+   `npm run dev`  
+
+The frontend will run at: http://localhost:5173
+
+---
+
+## Notes
+- Make sure the backend is running before opening the frontend.  
+- All React components are in the `src/` folder.  
+- `node_modules` is not included in the zip file, so you need to run `npm install` before starting.  
+- This project is small and simple, designed to show the main functionality clearly.
